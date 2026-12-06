@@ -8,8 +8,8 @@
       "alertedStatus": null
     },
     "parabank": {
-      "lastStatus": "fail",
-      "nonPassStreak": 1,
+      "lastStatus": "pass",
+      "nonPassStreak": 0,
       "unavailableStreak": 0,
       "issueNumber": null,
       "alertedStatus": null
@@ -22,5 +22,5 @@
       "alertedStatus": null
     }
   },
-  "updatedAt": "2026-12-06T08:02:36.007Z"
+  "updatedAt": "2026-12-06T20:51:49.391Z"
 }
