@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
-  <img src="docs/readme/banner-light.svg" alt="demo-sites-synthetic-monitor. Synthetic monitoring for three public demo sites. Every 6 hours a real browser runs one critical journey per site." width="100%">
+  <img src="docs/readme/banner-light.svg" alt="demo-sites-synthetic-monitor. A real browser runs one critical journey on three public demo sites every 6 hours" width="100%">
 </picture>
 
 [![Monitor](https://github.com/rohi-mahajan6/demo-sites-synthetic-monitor/actions/workflows/monitor.yml/badge.svg)](https://github.com/rohi-mahajan6/demo-sites-synthetic-monitor/actions/workflows/monitor.yml)
