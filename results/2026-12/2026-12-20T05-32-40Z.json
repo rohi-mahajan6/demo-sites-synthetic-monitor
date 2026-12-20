@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "runId": "50586421678",
+  "timestamp": "2026-12-20T05:32:40.618Z",
+  "trigger": "schedule",
+  "ci": {
+    "runUrl": "https://github.com/rohi-mahajan6/demo-sites-synthetic-monitor/actions/runs/50586421678",
+    "runner": "Linux (GitHub Actions)"
+  },
+  "results": [
+    {
+      "site": "saucedemo",
+      "siteName": "SauceDemo",
+      "journey": "checkout",
+      "url": "https://www.saucedemo.com/",
+      "status": "pass",
+      "durationMs": 780,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 780,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "open login page",
+          "status": "pass",
+          "durationMs": 369
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 107
+        },
+        {
+          "name": "add backpack to cart",
+          "status": "pass",
+          "durationMs": 48
+        },
+        {
+          "name": "open cart",
+          "status": "pass",
+          "durationMs": 47
+        },
+        {
+          "name": "enter checkout details",
+          "status": "pass",
+          "durationMs": 139
+        },
+        {
+          "name": "finish order",
+          "status": "pass",
+          "durationMs": 69
+        }
+      ],
+      "meta": {
+        "inventoryItems": 6,
+        "total": "$32.39"
+      },
+      "artifacts": []
+    },
+    {
+      "site": "parabank",
+      "siteName": "ParaBank",
+      "journey": "login-balance",
+      "url": "https://parabank.parasoft.com/parabank/",
+      "status": "pass",
+      "durationMs": 1654,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 1654,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "API login",
+          "status": "pass",
+          "durationMs": 465
+        },
+        {
+          "name": "open home page",
+          "status": "pass",
+          "durationMs": 392
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 531
+        },
+        {
+          "name": "accounts overview",
+          "status": "pass",
+          "durationMs": 11
+        },
+        {
+          "name": "account activity",
+          "status": "pass",
+          "durationMs": 255
+        }
+      ],
+      "meta": {
+        "accountCount": 11
+      },
+      "artifacts": []
+    },
+    {
+      "site": "inventree",
+      "siteName": "InvenTree demo",
+      "journey": "login-dashboard",
+      "url": "https://demo.inventree.org/",
+      "status": "pass",
+      "durationMs": 10384,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 10384,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "API server info",
+          "status": "pass",
+          "durationMs": 563
+        },
+        {
+          "name": "open login page",
+          "status": "pass",
+          "durationMs": 2769
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 4079
+        },
+        {
+          "name": "session user",
+          "status": "pass",
+          "durationMs": 223
+        },
+        {
+          "name": "parts list",
+          "status": "pass",
+          "durationMs": 2750
+        }
+      ],
+      "meta": {
+        "serverVersion": "1.8.0 dev",
+        "apiVersion": 603,
+        "loginHttpStatus": 200,
+        "partsListRows": 25,
+        "partsTotal": 487
+      },
+      "artifacts": []
+    }
+  ]
+}
