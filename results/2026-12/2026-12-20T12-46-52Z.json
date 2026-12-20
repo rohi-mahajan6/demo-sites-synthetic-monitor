@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "runId": "50626999242",
+  "timestamp": "2026-12-20T12:46:52.222Z",
+  "trigger": "schedule",
+  "ci": {
+    "runUrl": "https://github.com/rohi-mahajan6/demo-sites-synthetic-monitor/actions/runs/50626999242",
+    "runner": "Linux (GitHub Actions)"
+  },
+  "results": [
+    {
+      "site": "saucedemo",
+      "siteName": "SauceDemo",
+      "journey": "checkout",
+      "url": "https://www.saucedemo.com/",
+      "status": "pass",
+      "durationMs": 725,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 725,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "open login page",
+          "status": "pass",
+          "durationMs": 289
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 109
+        },
+        {
+          "name": "add backpack to cart",
+          "status": "pass",
+          "durationMs": 40
+        },
+        {
+          "name": "open cart",
+          "status": "pass",
+          "durationMs": 64
+        },
+        {
+          "name": "enter checkout details",
+          "status": "pass",
+          "durationMs": 156
+        },
+        {
+          "name": "finish order",
+          "status": "pass",
+          "durationMs": 66
+        }
+      ],
+      "meta": {
+        "inventoryItems": 6,
+        "total": "$32.39"
+      },
+      "artifacts": []
+    },
+    {
+      "site": "parabank",
+      "siteName": "ParaBank",
+      "journey": "login-balance",
+      "url": "https://parabank.parasoft.com/parabank/",
+      "status": "fail",
+      "durationMs": 61,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "fail",
+          "durationMs": 159,
+          "failingStep": {
+            "name": "API login",
+            "index": 0,
+            "error": "API login answered HTTP 400",
+            "httpStatus": null
+          }
+        },
+        {
+          "attempt": 2,
+          "status": "fail",
+          "durationMs": 61,
+          "failingStep": {
+            "name": "API login",
+            "index": 0,
+            "error": "API login answered HTTP 400",
+            "httpStatus": null
+          }
+        }
+      ],
+      "flaky": false,
+      "failingStep": {
+        "name": "API login",
+        "index": 0,
+        "error": "API login answered HTTP 400",
+        "httpStatus": null
+      },
+      "steps": [
+        {
+          "name": "API login",
+          "status": "fail",
+          "durationMs": 61
+        }
+      ],
+      "meta": {},
+      "artifacts": [
+        "parabank/attempt-1.png",
+        "parabank/attempt-1-trace.zip",
+        "parabank/attempt-2.png",
+        "parabank/attempt-2-trace.zip"
+      ]
+    },
+    {
+      "site": "inventree",
+      "siteName": "InvenTree demo",
+      "journey": "login-dashboard",
+      "url": "https://demo.inventree.org/",
+      "status": "pass",
+      "durationMs": 10274,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 10274,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "API server info",
+          "status": "pass",
+          "durationMs": 715
+        },
+        {
+          "name": "open login page",
+          "status": "pass",
+          "durationMs": 2926
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 3483
+        },
+        {
+          "name": "session user",
+          "status": "pass",
+          "durationMs": 245
+        },
+        {
+          "name": "parts list",
+          "status": "pass",
+          "durationMs": 2905
+        }
+      ],
+      "meta": {
+        "serverVersion": "1.8.0 dev",
+        "apiVersion": 603,
+        "loginHttpStatus": 200,
+        "partsListRows": 25,
+        "partsTotal": 450
+      },
+      "artifacts": []
+    }
+  ]
+}
