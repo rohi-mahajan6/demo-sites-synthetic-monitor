@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "runId": "51265858879",
+  "timestamp": "2026-12-23T06:27:42.995Z",
+  "trigger": "schedule",
+  "ci": {
+    "runUrl": "https://github.com/rohi-mahajan6/demo-sites-synthetic-monitor/actions/runs/51265858879",
+    "runner": "Linux (GitHub Actions)"
+  },
+  "results": [
+    {
+      "site": "saucedemo",
+      "siteName": "SauceDemo",
+      "journey": "checkout",
+      "url": "https://www.saucedemo.com/",
+      "status": "pass",
+      "durationMs": 905,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 905,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "open login page",
+          "status": "pass",
+          "durationMs": 437
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 127
+        },
+        {
+          "name": "add backpack to cart",
+          "status": "pass",
+          "durationMs": 53
+        },
+        {
+          "name": "open cart",
+          "status": "pass",
+          "durationMs": 66
+        },
+        {
+          "name": "enter checkout details",
+          "status": "pass",
+          "durationMs": 153
+        },
+        {
+          "name": "finish order",
+          "status": "pass",
+          "durationMs": 68
+        }
+      ],
+      "meta": {
+        "inventoryItems": 6,
+        "total": "$32.39"
+      },
+      "artifacts": []
+    },
+    {
+      "site": "parabank",
+      "siteName": "ParaBank",
+      "journey": "login-balance",
+      "url": "https://parabank.parasoft.com/parabank/",
+      "status": "pass",
+      "durationMs": 1356,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "pass",
+          "durationMs": 1356,
+          "failingStep": null
+        }
+      ],
+      "flaky": false,
+      "failingStep": null,
+      "steps": [
+        {
+          "name": "API login",
+          "status": "pass",
+          "durationMs": 249
+        },
+        {
+          "name": "open home page",
+          "status": "pass",
+          "durationMs": 396
+        },
+        {
+          "name": "log in",
+          "status": "pass",
+          "durationMs": 396
+        },
+        {
+          "name": "accounts overview",
+          "status": "pass",
+          "durationMs": 88
+        },
+        {
+          "name": "account activity",
+          "status": "pass",
+          "durationMs": 227
+        }
+      ],
+      "meta": {
+        "accountCount": 12
+      },
+      "artifacts": []
+    },
+    {
+      "site": "inventree",
+      "siteName": "InvenTree demo",
+      "journey": "login-dashboard",
+      "url": "https://demo.inventree.org/",
+      "status": "unavailable",
+      "durationMs": 30023,
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "unavailable",
+          "durationMs": 30003,
+          "failingStep": {
+            "name": "API server info",
+            "index": 0,
+            "error": "no response from https://demo.inventree.org/api/ within 30000 ms",
+            "httpStatus": null
+          }
+        },
+        {
+          "attempt": 2,
+          "status": "unavailable",
+          "durationMs": 30023,
+          "failingStep": {
+            "name": "API server info",
+            "index": 0,
+            "error": "no response from https://demo.inventree.org/api/ within 30000 ms",
+            "httpStatus": null
+          }
+        }
+      ],
+      "flaky": false,
+      "failingStep": {
+        "name": "API server info",
+        "index": 0,
+        "error": "no response from https://demo.inventree.org/api/ within 30000 ms",
+        "httpStatus": null
+      },
+      "steps": [
+        {
+          "name": "API server info",
+          "status": "unavailable",
+          "durationMs": 30022
+        }
+      ],
+      "meta": {},
+      "artifacts": [
+        "inventree/attempt-1.png",
+        "inventree/attempt-1-trace.zip",
+        "inventree/attempt-2.png",
+        "inventree/attempt-2-trace.zip"
+      ]
+    }
+  ]
+}

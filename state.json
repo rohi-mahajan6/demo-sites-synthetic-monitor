@@ -15,12 +15,12 @@
       "alertedStatus": null
     },
     "inventree": {
-      "lastStatus": "pass",
-      "nonPassStreak": 0,
-      "unavailableStreak": 0,
+      "lastStatus": "unavailable",
+      "nonPassStreak": 1,
+      "unavailableStreak": 1,
       "issueNumber": null,
       "alertedStatus": null
     }
   },
-  "updatedAt": "2026-12-22T23:29:05.488Z"
+  "updatedAt": "2026-12-23T06:27:42.995Z"
 }
