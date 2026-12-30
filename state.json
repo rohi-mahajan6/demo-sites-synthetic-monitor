@@ -8,19 +8,19 @@
       "alertedStatus": null
     },
     "parabank": {
-      "lastStatus": "fail",
-      "nonPassStreak": 1,
-      "unavailableStreak": 0,
-      "issueNumber": null,
-      "alertedStatus": null
-    },
-    "inventree": {
       "lastStatus": "pass",
       "nonPassStreak": 0,
       "unavailableStreak": 0,
       "issueNumber": null,
       "alertedStatus": null
+    },
+    "inventree": {
+      "lastStatus": "unavailable",
+      "nonPassStreak": 1,
+      "unavailableStreak": 1,
+      "issueNumber": null,
+      "alertedStatus": null
     }
   },
-  "updatedAt": "2026-12-29T20:22:52.259Z"
+  "updatedAt": "2026-12-30T07:05:03.118Z"
 }
